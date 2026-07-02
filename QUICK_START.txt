@@ -1,0 +1,158 @@
+🚀 QUICK START - STREAMLIT DASHBOARD
+================================================================================
+
+✅ STEP 1: Install (Windows/Mac/Linux)
+────────────────────────────────────────────────────────────────────────────
+
+Windows:
+  1. Open Command Prompt (Win + R → cmd → Enter)
+  2. Copy-paste:
+     pip install -r requirements.txt
+
+
+Mac/Linux:
+  1. Open Terminal
+  2. Copy-paste:
+     pip install -r requirements.txt
+
+
+✅ STEP 2: Run Locally
+────────────────────────────────────────────────────────────────────────────
+
+Copy-paste in same terminal:
+  streamlit run streamlit_dashboard.py
+
+Wait 10-15 seconds...
+→ Dashboard opens automatically in your browser at http://localhost:8501
+
+
+✅ STEP 3: Use the Dashboard
+────────────────────────────────────────────────────────────────────────────
+
+Left Sidebar:
+  • Select funds to display (default: first 10)
+  • Choose analysis period (1/2/3 years)
+  • Pick chart type (Normalized/NAV/Returns)
+  • Click "Refresh" to update data
+
+Tabs:
+  📈 Chart      → Interactive performance chart
+  📊 Table      → Download as CSV
+  🏆 Rankings   → Top funds & all-time highs
+  📋 Details    → Deep dive on individual funds
+
+
+✅ STEP 4: Deploy Free (Optional)
+────────────────────────────────────────────────────────────────────────────
+
+To share with friends/colleagues via URL:
+
+  a) Create GitHub repo:
+     https://github.com/new
+     Upload:
+       - streamlit_dashboard.py
+       - requirements.txt
+
+  b) Go to Streamlit Cloud:
+     https://share.streamlit.io
+     
+  c) Click "New app"
+     Select your repo → branch → streamlit_dashboard.py
+     
+  d) Click "Deploy"
+     → App goes live in 30 seconds!
+     → Get public URL to share
+
+
+================================================================================
+FEATURES OVERVIEW
+================================================================================
+
+✨ Interactive Charts
+   - Zoom, pan, hover for values
+   - Toggle funds on/off by clicking legend
+   - ⭐ marks funds at all-time high
+
+📊 Performance Metrics
+   - CAGR (Compound Annual Growth Rate)
+   - Total Returns
+   - Absolute NAV change
+   - Distance from All-Time High
+
+🔄 Real-Time Data
+   - Fetches latest NAV from AMFI
+   - Sensex from Yahoo Finance
+   - Cached for 1 hour (instant 2nd load)
+
+📥 Export
+   - Download performance table as CSV
+   - Use in Excel/Google Sheets
+
+
+================================================================================
+COMMON QUESTIONS
+================================================================================
+
+Q: Do I need to run this on a server?
+A: No! Your computer acts as server locally.
+   To share: Deploy to Streamlit Cloud (see Step 4)
+
+Q: Is it free?
+A: Yes! Streamlit Cloud is FREE forever.
+
+Q: Can I customize colors/funds?
+A: Yes! Edit the Python file and redeploy.
+
+Q: What if some funds fail to load?
+A: Normal - some APIs are down. Refresh and try again.
+
+Q: How often is data updated?
+A: Real-time (cached 1 hour to reduce API calls)
+
+Q: Can I use this on phone?
+A: Yes! Dashboard is responsive (mobile-friendly).
+
+Q: How do I stop it?
+A: Press Ctrl + C in terminal
+
+
+================================================================================
+FILES YOU NEED
+================================================================================
+
+📄 streamlit_dashboard.py   ← Main app (this file)
+📄 requirements.txt         ← Dependencies
+📄 DEPLOYMENT_GUIDE.md      ← Full instructions
+
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+❌ "ModuleNotFoundError: No module named 'streamlit'"
+   → Run: pip install -r requirements.txt
+
+❌ Some funds say "FAILED"
+   → Click "Refresh All Data" button in sidebar
+
+❌ Dashboard is slow
+   → Select fewer funds in sidebar
+
+❌ Port 8501 already in use
+   → Run: streamlit run streamlit_dashboard.py --server.port 8502
+
+
+================================================================================
+NEXT STEPS
+================================================================================
+
+1. Run locally & test it out
+2. Deploy to Streamlit Cloud (share with others)
+3. Customize: Add more funds, change colors
+4. Add features: Email alerts, PDF export, etc.
+
+
+Questions? → Check DEPLOYMENT_GUIDE.md for detailed help
+
+
+Happy analyzing! 📊✨
